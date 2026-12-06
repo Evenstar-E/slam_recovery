@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>scout_lio_field</name>
+  <version>0.1.0</version>
+  <description>External Mid-360 message adapter for the Scout LIO evaluation.</description>
+  <maintainer email="Evenstar-E@users.noreply.github.com">slam_recovery maintainers</maintainer>
+  <license>See repository notices</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <depend>roscpp</depend>
+  <depend>sensor_msgs</depend>
+  <depend>topic_tools</depend>
+  <depend>livox_ros_driver</depend>
+  <exec_depend>fast_lio</exec_depend>
+  <exec_depend>livox_ros_driver2</exec_depend>
+</package>

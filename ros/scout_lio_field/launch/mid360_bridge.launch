@@ -1,0 +1,10 @@
+<launch>
+  <arg name="input" default="/livox/lidar"/>
+  <arg name="legacy_output" default="/field/lidar_legacy"/>
+  <arg name="observation_output" default="/field/lidar_geometry"/>
+  <node pkg="scout_lio_field" type="mid360_bridge" name="mid360_bridge" output="screen">
+    <param name="input" value="$(arg input)"/>
+    <param name="legacy_output" value="$(arg legacy_output)"/>
+    <param name="observation_output" value="$(arg observation_output)"/>
+  </node>
+</launch>
